@@ -474,3 +474,32 @@ We're transparent about what critique currently **does not** support:
 - ❌ iOS SDK is community-maintained
 
 None of these are architectural blockers — just prioritization.
+
+
+## SDK Installation
+
+### Maven
+```xml
+<dependency>
+  <groupId>com.example</groupId>
+  <artifactId>critique-sdk</artifactId>
+  <version>1.2.0</version>
+</dependency>
+```
+
+### Gradle (Kotlin)
+```kotlin
+implementation("com.example:critique-sdk:1.2.0")
+```
+
+### pip
+```bash
+pip install critique-sdk
+```
+
+### npm
+```bash
+npm install @example/repo-sdk
+```
+
+All SDKs are auto-generated from OpenAPI — always in sync.
